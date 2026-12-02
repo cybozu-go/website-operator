@@ -35,6 +35,15 @@
       enabled: false,
     },
     {
+      matchPackageNames: [
+        'ghcr.io/cybozu/ubuntu',
+      ],
+      matchUpdateTypes: [
+        'digest',
+      ],
+      enabled: false,
+    },
+    {
       description: 'The builder Dockerfiles get the base image tag from containers/BASE_TAG through the BASE_TAG build arg',
       matchManagers: [
         'dockerfile',
