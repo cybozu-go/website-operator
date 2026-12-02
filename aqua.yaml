@@ -12,6 +12,7 @@ registries:
     ref: v4.583.0 # renovate: depName=aquaproj/aqua-registry
 packages:
   - name: arttor/helmify@v0.4.20
+  - name: azu/dockerfile-pin@v1.7.0
   - name: goreleaser/goreleaser@v2.18.0
   - name: suzuki-shunsuke/pinact@v4.1.1
   - name: kubernetes-sigs/controller-runtime/setup-envtest@v0.24.1
