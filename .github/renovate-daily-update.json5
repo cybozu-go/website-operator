@@ -1,0 +1,90 @@
+{
+  $schema: 'https://docs.renovatebot.com/renovate-schema.json',
+  extends: [
+    'config:best-practices',
+  ],
+  labels: [
+    'dependencies',
+  ],
+  configMigration: false,
+  separateMajorMinor: false,
+  enabledManagers: [
+    'dockerfile',
+    'custom.regex',
+  ],
+  customManagers: [
+    {
+      customType: 'regex',
+      description: 'Update the ubuntu base image that the builder images are built on',
+      managerFilePatterns: [
+        '/^containers/BASE_TAG$/',
+      ],
+      matchStrings: [
+        '^(?<currentValue>\\d+\\.\\d+\\.\\d{8})@(?<currentDigest>sha256:[a-f0-9]{64})',
+      ],
+      depNameTemplate: 'ghcr.io/cybozu/ubuntu',
+      datasourceTemplate: 'docker',
+    },
+  ],
+  packageRules: [
+    {
+      description: 'Update only ghcr.io/cybozu/ubuntu',
+      matchPackageNames: [
+        '!ghcr.io/cybozu/ubuntu',
+      ],
+      enabled: false,
+    },
+    {
+      matchPackageNames: [
+        'ghcr.io/cybozu/ubuntu',
+      ],
+      matchUpdateTypes: [
+        'digest',
+      ],
+      enabled: false,
+    },
+    {
+      description: 'The builder Dockerfiles get the base image tag from containers/BASE_TAG through the BASE_TAG build arg',
+      matchManagers: [
+        'dockerfile',
+      ],
+      matchFileNames: [
+        'containers/**',
+      ],
+      enabled: false,
+    },
+    {
+      matchPackageNames: [
+        'ghcr.io/cybozu/ubuntu',
+      ],
+      versioning: 'regex:^(?<compatibility>\\d+\\.\\d+)\\.(?<major>\\d{8})$',
+      minimumReleaseAge: '0 days',
+      groupName: 'Daily dependency updates',
+      prTitle: 'Daily dependency updates',
+      bumpVersions: [
+        {
+          name: 'Sync the website-operator-ubuntu tag with the ubuntu base image tag',
+          filePatterns: [
+            'containers/ubuntu/TAG',
+          ],
+          matchStrings: [
+            '^(?<version>\\d+\\.\\d+\\.\\d{8})',
+          ],
+          bumpType: 'sync',
+        },
+        {
+          // A TAG is `<version>.<revision>` (e.g. 1.30.6.2). Matching the last three
+          // parts as semver and bumping its patch increments the revision only.
+          name: 'Bump builder image revisions',
+          filePatterns: [
+            'containers/{nginx,node,python}/TAG',
+          ],
+          matchStrings: [
+            '(?<version>\\d+\\.\\d+\\.\\d+)\\n?$',
+          ],
+          bumpType: 'patch',
+        },
+      ],
+    },
+  ],
+}
