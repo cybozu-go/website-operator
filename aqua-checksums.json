@@ -61,18 +61,18 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/goreleaser/goreleaser/v2.18.0/goreleaser_Darwin_all.tar.gz",
-      "checksum": "285ABB188274F3EEBFFB97FCD17A7D25F109FE33E234597C393E78E869386D5C",
+      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.3/goreleaser_Darwin_all.tar.gz",
+      "checksum": "E2C896685FCDB3EC255CE30E86AB073D56F3C02EB539061E749E98D9BE1FC2B6",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/goreleaser/goreleaser/v2.18.0/goreleaser_Linux_arm64.tar.gz",
-      "checksum": "1975566C9668E6F4247E6BB57656F21DA13635C24D948EF47B1232E5C864A35B",
+      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.3/goreleaser_Linux_arm64.tar.gz",
+      "checksum": "CFCE0AFC7BCC14447DF211CC10C0012CFC395646070BCF23E840B16CBCE6D204",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/goreleaser/goreleaser/v2.18.0/goreleaser_Linux_x86_64.tar.gz",
-      "checksum": "41CDF49B653784B03A08013DD99E382CD5D463049E915C2D818EAED182AE6197",
+      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.3/goreleaser_Linux_x86_64.tar.gz",
+      "checksum": "A36D5D7D07A5E538E052CEF2A9F93F1CD4AF493CF5A3712B9177C1EBE360F0E7",
       "algorithm": "sha256"
     },
     {
@@ -156,83 +156,83 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/mikefarah/yq/v4.53.2/yq_darwin_amd64",
-      "checksum": "616B0A0F6A5B79D746F05A169C2B9BB40DEE00C605EF165B9A1C1681BBA738AC",
+      "id": "github_release/github.com/mikefarah/yq/v4.54.3/yq_darwin_amd64",
+      "checksum": "6BBF9496EDDBCC18EEB3047AC9EE8A400FF184D44A1F38CC55893185370D4B98300CE9D37293C9CB39CA2826A2F84FCAAD100346EBD1887E60A9A4E34C2E114D",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "github_release/github.com/mikefarah/yq/v4.54.3/yq_darwin_arm64",
+      "checksum": "03ED7026BA8BE7B8D534ED029A950115E7FB2838BD84555E012004751FD073C6240B2F020D2F6A70ED394E76550A55B66427A4FE82B481E1560C53E8E220CFDF",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "github_release/github.com/mikefarah/yq/v4.54.3/yq_linux_amd64",
+      "checksum": "878AE8D298D3E1159B9272A093618F4AEE78FA118B2D4C2947C90E54F80DEFDA9914E7A42CE5465AF523D704B15AEAEF9B36B88347BC65D21C13AD6339BF54B7",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "github_release/github.com/mikefarah/yq/v4.54.3/yq_linux_arm64",
+      "checksum": "A5D57AECCF68F5C53E55B2522AEFD65CB88567E3F0D5670150F98A34BB76B1BB0FC9FB71CEF025D1ECAB2D9B155AC318154A73EB82A7B62BBE98F839FD940894",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v5.0.2/pinact_darwin_amd64.tar.gz",
+      "checksum": "8FB6A0EE87B59BC2778371527C58A46073D5E289919BBD1C2559EFF7EFEB74E3",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/mikefarah/yq/v4.53.2/yq_darwin_arm64",
-      "checksum": "541BA2287560DF70F561955E2D7F7E1CD00CF2A15A884F6B5C87A4BFA887BC07",
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v5.0.2/pinact_darwin_arm64.tar.gz",
+      "checksum": "9B9545D53376654005DAAEE5AB736D579887205CA3DF99925C8FE8358C6E7FDB",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/mikefarah/yq/v4.53.2/yq_linux_amd64",
-      "checksum": "D56BF5C6819E8E696340C312BD70F849DC1678A7CDA9C2AD63EEBD906371D56B",
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v5.0.2/pinact_linux_amd64.tar.gz",
+      "checksum": "7F003D8F51E984C2264D2009D430E3E0E87AE404A0E2DC2A9A277B0F731BF5B7",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/mikefarah/yq/v4.53.2/yq_linux_arm64",
-      "checksum": "03061B2A50C7A498DE2BBB92D7CB078CE433011F085A4994117C2726BE4106EA",
+      "id": "github_release/github.com/suzuki-shunsuke/pinact/v5.0.2/pinact_linux_arm64.tar.gz",
+      "checksum": "326E27F5B3B5FCA21E6A169B2785BA2023DF3DD9EE82DD0F4E438CB1220B68D7",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/suzuki-shunsuke/pinact/v4.1.1/pinact_darwin_amd64.tar.gz",
-      "checksum": "513678FDB0BB59B2742DD06D28F0EE851496A83BA939954009AA6BE53F5AEC9C",
+      "id": "github_release/github.com/tilt-dev/ctlptl/v0.9.6/ctlptl.0.9.6.linux.arm64.tar.gz",
+      "checksum": "6817485BEE0BE90889D5ACF56920DCC890D8FBEC31477F7A97353E08B86DB8AC",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/suzuki-shunsuke/pinact/v4.1.1/pinact_darwin_arm64.tar.gz",
-      "checksum": "C13998C9F0DD09D8973700938AA5F6AC52A1DB4E94D4F578D8CC976CDA478614",
+      "id": "github_release/github.com/tilt-dev/ctlptl/v0.9.6/ctlptl.0.9.6.linux.x86_64.tar.gz",
+      "checksum": "A83AD620D04A526FD4186ADFAB9E757E8D59B9BECF9B1244A9416DFAABEC610F",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/suzuki-shunsuke/pinact/v4.1.1/pinact_linux_amd64.tar.gz",
-      "checksum": "D1CFFEBE5704B74E2E5F8A864EFB9F7E54768972DC686188C008033FB1797841",
+      "id": "github_release/github.com/tilt-dev/ctlptl/v0.9.6/ctlptl.0.9.6.mac.arm64.tar.gz",
+      "checksum": "6EF761E27F68E002279054A4F9536887CCB94B118FAEE7BCF41BC905691ED2A3",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/suzuki-shunsuke/pinact/v4.1.1/pinact_linux_arm64.tar.gz",
-      "checksum": "DD1F29908319ED3E59F9FE6B39196EFBB76936357F3BD741CD759A96306AE8D8",
+      "id": "github_release/github.com/tilt-dev/ctlptl/v0.9.6/ctlptl.0.9.6.mac.x86_64.tar.gz",
+      "checksum": "3B0EEE55AB60ADD887E44DCBD241594B61552CFF89EA04CCE7EE40E1FC586515",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tilt-dev/ctlptl/v0.9.5/ctlptl.0.9.5.linux.arm64.tar.gz",
-      "checksum": "6096BABBC4A7998FD3D2D8FEE9C7A51EFC2435E22E7A8DC990BB815587D03704",
+      "id": "github_release/github.com/tilt-dev/tilt/v0.37.9/tilt.0.37.9.linux.arm64.tar.gz",
+      "checksum": "FB180544DA945F346757EB64E12F23F5105A6B0ED67846845057861C99CB8D23",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tilt-dev/ctlptl/v0.9.5/ctlptl.0.9.5.linux.x86_64.tar.gz",
-      "checksum": "CF5F0F918C34DE069047706448D825015843BEB1A829EC3AB2D3B81F6E309D18",
+      "id": "github_release/github.com/tilt-dev/tilt/v0.37.9/tilt.0.37.9.linux.x86_64.tar.gz",
+      "checksum": "E70BB856B8E1CDDB249B1E4231C1B1EDCA1F78167415EFFBDC9A1E893B6B9A19",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tilt-dev/ctlptl/v0.9.5/ctlptl.0.9.5.mac.arm64.tar.gz",
-      "checksum": "58261C33D32407CCBB69CA8445CC9D014E399E585F966FDD833CCEE3B304751A",
+      "id": "github_release/github.com/tilt-dev/tilt/v0.37.9/tilt.0.37.9.mac.arm64.tar.gz",
+      "checksum": "B3A3AD44F6C2D92ABB49191A2E0DFA16DD1D84A367C97D83074E46AF347A0426",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tilt-dev/ctlptl/v0.9.5/ctlptl.0.9.5.mac.x86_64.tar.gz",
-      "checksum": "D26B3FB661412B84C69D5CE2A740E1FD380D91730E3EE54B36A7268D20ED8C60",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/tilt-dev/tilt/v0.37.7/tilt.0.37.7.linux.arm64.tar.gz",
-      "checksum": "9F381347FA18FFCA3F1D3DCDD3F6745281A6647E6107199832CEAA62A461964A",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/tilt-dev/tilt/v0.37.7/tilt.0.37.7.linux.x86_64.tar.gz",
-      "checksum": "B695193FAB68DEF8310CB971FA60BBE47BA0A782E24F54EBAD287C13316A61B0",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/tilt-dev/tilt/v0.37.7/tilt.0.37.7.mac.arm64.tar.gz",
-      "checksum": "7F54AFFF29CAE67E2751C13DF00A66D56F6FBC4463573089059BA673CF128687",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/tilt-dev/tilt/v0.37.7/tilt.0.37.7.mac.x86_64.tar.gz",
-      "checksum": "2022E675F9A32CDC651E8096A12CAA38720BE2D692D7347798607873A107FD61",
+      "id": "github_release/github.com/tilt-dev/tilt/v0.37.9/tilt.0.37.9.mac.x86_64.tar.gz",
+      "checksum": "E8D6A3BDDF0118FA1D46E1090608762D07B33CB0DAB8578B17BF001979172CED",
       "algorithm": "sha256"
     },
     {
@@ -256,8 +256,8 @@
       "algorithm": "sha256"
     },
     {
-      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.583.0/registry.yaml",
-      "checksum": "4DF93DAEA98288B1C20AFA5AA9559CD09E6311C82D5FEBB6081B0D7F5F57A3EF",
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.596.0/registry.yaml",
+      "checksum": "6BA12426C6B8A03CDF60963E23BD6782DC660B68DDF4CCCC072B3F973D0DC4B3",
       "algorithm": "sha256"
     }
   ]

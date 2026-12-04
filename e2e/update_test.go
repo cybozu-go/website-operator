@@ -39,7 +39,7 @@ func testUpdate() {
 			if err != nil {
 				return err
 			}
-			if deployment.Status.UpdatedReplicas != 1 {
+			if deployment.Status.AvailableReplicas != 1 {
 				return errors.New("should be updated")
 			}
 			return nil
@@ -54,6 +54,7 @@ func testUpdate() {
 			if err != nil {
 				return err
 			}
+			res.Body.Close()
 			if res.StatusCode != http.StatusOK {
 				return fmt.Errorf("failed to update: %d", res.StatusCode)
 			}
