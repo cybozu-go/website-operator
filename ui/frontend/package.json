@@ -8,11 +8,11 @@
   "author": "cybozu-go",
   "license": "MIT",
   "dependencies": {
-    "alpinejs": "3.16.2"
+    "alpinejs": "3.17.5"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "4.3.3",
-    "postcss": "8.5.26",
-    "tailwindcss": "4.3.3"
+    "@tailwindcss/postcss": "4.3.5",
+    "postcss": "8.5.33",
+    "tailwindcss": "4.3.5"
   }
 }

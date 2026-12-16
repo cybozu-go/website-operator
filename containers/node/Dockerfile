@@ -1,25 +1,25 @@
-ARG NODE_VERSION=24.22.3
-ARG PNPM_VERSION=v11.28.11
+ARG NODE_VERSION=24.24.0
+ARG PNPM_VERSION=v11.29.0
 ARG BASE_TAG=24.04
 
 FROM scratch AS node-amd64
 ARG NODE_VERSION
-ADD --checksum=sha256:061ec3e3062115705b56b51fa9cc330ab50d34b6969387d4e4b1a50c6809acc2 \
+ADD --checksum=sha256:dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937 \
     https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.gz /node.tar.gz
 
 FROM scratch AS node-arm64
 ARG NODE_VERSION
-ADD --checksum=sha256:261af2af250dfd7e9f25cf151d1b2713a0adf8f10a9ad116c4947f68627affe8 \
+ADD --checksum=sha256:b6f6681e3560e4d61ffbcd6686e25640624276f4b6b28015647bbeee0fb9a5a8 \
     https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-arm64.tar.gz /node.tar.gz
 
 FROM scratch AS pnpm-amd64
 ARG PNPM_VERSION
-ADD --checksum=sha256:245b9ad9dd85b2ce876d62adf93fd2b227bd3c230deeb8a54b4d6a08f5a2d136 \
+ADD --checksum=sha256:e12858b72d12a92aa1a221dc5e698bcace14cbad6e04853e8e561fc382f1ad7e \
     https://github.com/pnpm/pnpm/releases/download/${PNPM_VERSION}/pnpm-linux-x64.tar.gz /pnpm.tar.gz
 
 FROM scratch AS pnpm-arm64
 ARG PNPM_VERSION
-ADD --checksum=sha256:9c60e840e5e61f90a24adbe686a097237bcb31a68a5a78bf52cf904105fcc078 \
+ADD --checksum=sha256:2412eb5738ebde48330a2bd063822052cf75d039619c330e64561156aa72fe2e \
     https://github.com/pnpm/pnpm/releases/download/${PNPM_VERSION}/pnpm-linux-arm64.tar.gz /pnpm.tar.gz
 
 # Select the right download stage based on the target architecture
