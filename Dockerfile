@@ -1,4 +1,4 @@
-FROM ghcr.io/cybozu/ubuntu:24.04.20261204@sha256:1ac25d3966862424228e517d88975e5d49c57cb4a1696a8b983768281d172c17 AS base
+FROM ghcr.io/cybozu/ubuntu:24.04.20261216@sha256:fb0ea3fa2b75164a67344e4a4ba001156e73f906117de78d6d965147dfb17faf AS base
 
 LABEL org.opencontainers.image.source=https://github.com/cybozu-go/website-operator
 
