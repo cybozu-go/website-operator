@@ -66,9 +66,10 @@ jobs:
     name: All e2e tests passed
     runs-on: ubuntu-slim
     needs: e2e
+    if: always()
     permissions: {}
     steps:
-      - run: echo ok
+      - run: test "${{ needs.e2e.result }}" = "success"
   builders:
     name: Build builder containers
     runs-on: ubuntu-26.04
@@ -141,9 +142,10 @@ jobs:
     name: All builder images are built
     runs-on: ubuntu-slim
     needs: builders
+    if: always()
     permissions: {}
     steps:
-      - run: echo ok
+      - run: test "${{ needs.builders.result }}" = "success"
   scan-images:
     name: Scan images
     needs: wait-for-build-images
